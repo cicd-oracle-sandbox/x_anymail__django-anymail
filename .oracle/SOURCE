@@ -1,0 +1,4 @@
+upstream: https://github.com/anymail/django-anymail
+commit: fc1bd1497fd35b355f345ec6fdc542b75c805004
+license: BSD-3-Clause
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
