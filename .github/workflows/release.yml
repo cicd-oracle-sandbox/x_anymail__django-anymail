@@ -17,6 +17,11 @@ on:
     tags: ["v[0-9]*"]
   workflow_dispatch:
 
+permissions:
+    contents: write
+    issues: write
+    repository-projects: write
+
 jobs:
   release:
     runs-on: ubuntu-20.04
